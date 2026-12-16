@@ -1,4 +1,54 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+AI / Copilot Platform Engineer Senior,Full-time,Master's Degree,,Buenos Aires y alrededores,Software Development,2026-12-09,2027-03-16,"Sobre Fligoo En Fligoo, diseñamos e implementamos soluciones avanzadas de Inteligencia Artificial y softwarepara grandes organizaciones que operan a escala. Combinamosproductos propios de IA— principalmente enfocados en analítica predictiva y modelado de comportamiento— conservicios de desarrollo de IA y softwarepara ayudar a las empresas a construir aplicaciones más inteligentes, mejorar la toma de decisiones y acelerar lainnovación. Trabajamos con compañías líderes como Broadridge, BASF, Red Bull y YPF, entre otras. Sobre la Posición Location: Buenos Aires (Híbrido - Microcentro)Position: Full-Time Propósito del puesto Diseñar, implementar y evolucionar capacidades de inteligencia artificial, automatización y agentes digitalessobre la Digital Platform corporativa, habilitando el desarrollo seguro, gobernado, escalable y reutilizable desoluciones basadas en Microsoft Copilot, Copilot Studio, Power Platform y tecnologías asociadas. Responsabilidades.
+• Diseñar e implementar agentes, asistentes y soluciones conversacionales.
+• Configurar y desarrollar soluciones sobre Copilot Studio y Power Platform.
+• Implementar automatizaciones y capacidades de inteligencia artificial aplicadas a procesos.
+• Integrar agentes y automatizaciones con aplicaciones, APIs, fuentes de conocimiento y datos corporativos.
+• Diseñar e implementar patrones RAG y búsqueda semántica cuando corresponda.
+• Desarrollar conectores, acciones, plugins y componentes de integración.
+• Aplicar prácticas de seguridad, autenticación, autorización y gestión de accesos.
+• Aplicar lineamientos de arquitectura, gobierno de datos, Responsible AI y ciberseguridad definidos por la Compañía.
+• Diseñar componentes, plantillas y patrones reutilizables.
+• Implementar mecanismos de monitoreo, evaluación y trazabilidad.
+• Documentar configuraciones, integraciones y decisiones técnicas.
+• Ejecutar actividades de transferencia de conocimiento a DVP. Experiencia obligatoria
+• Mínimo cinco (5) años de experiencia profesional relevante.
+• Experiencia comprobable en Power Platform, automatización o plataformas Microsoft Cloud.
+• Participación en al menos un proyecto productivo de inteligencia artificial generativa, agentes digitales, automatización inteligente o soluciones conversacionales.
+• Experiencia en integración mediante APIs y mecanismos de autenticación empresarial.
+• Experiencia en documentación e industrialización de soluciones digitales. Conocimientos técnicos obligatorios Plataforma Microsoft
+• Microsoft Copilot Studio.
+• Microsoft Power Apps.
+• Microsoft Power Automate.
+• Microsoft Dataverse.
+• AI Builder o capacidades equivalentes de Power Platform.
+• Microsoft 365 y sus mecanismos de integración. Inteligencia artificial
+• IA generativa y modelos de lenguaje.
+• Diseño y evaluación de prompts.
+• Diseño de agentes y experiencias conversacionales.
+• RAG, embeddings y búsqueda semántica.
+• Fuentes de conocimiento y bases vectoriales.
+• Evaluación, monitoreo y trazabilidad de respuestas y acciones. Integración y seguridad
+• APIs REST.
+• Microsoft Graph.
+• Open API.
+• OAuth 2. 0.
+• Microsoft Entra ID.
+• Webhooks y mecanismos equivalentes.
+• Gestión de identidades, permisos y secretos. Datos y gobierno
+• SQL y modelado de datos.
+• Integración con Data Products y fuentes corporativas.
+• Principios de gobierno y calidad de datos.
+• Seguridad y privacidad aplicadas a IA.
+• Responsible AI.
+• Fundamentos de observabilidad y gestión de consumos.",https://fligoo.com,https://www.linkedin.com/company/fligoo,Fligoo,https://media.licdn.com/dms/image/v2/D4D0BAQFUtAvLCLLu4Q/company-logo_200_200/B4DZc2ZEThHwAI-/0/1748964231999/fligoo_logo?e=2147483647&v=beta&t=hpMdif1o8At2hjEfVLQYaQFdM0JaBWlwECosLBLKdxc,Software Development,2013,Privately Held,https://fligoo.com,"San Francisco, California","Fligoo is a data and AI expert company that builds high-quality products and delivers intelligent solutions at speed. We specialize in leveraging artificial intelligence to predict behaviors, trends, and decisions — turning complex challenges into high-impact results for leading organizations. 
+ 
+Our proprietary technology combines advanced algorithms, machine learning, and real-time data analysis to power strategic decision-making — especially in financial services, wealth management, retail, telcos, and other high-demand industries.
+ 
+Founded in 2013 and headquartered in San Francisco, Fligoo has a global footprint with teams in the United States, Brazil, and Argentina. Our solutions are trusted by companies that seek precision, efficiency, and scalable innovation.
+ 
+Mission: Democratize world opportunities through technology and innovation.
+Vision: To be the most recognized company for its technology and methodologies, solving complex problems with meaningful impact on people's lives.",https://ar.linkedin.com/jobs/view/ai-copilot-platform-engineer-senior-at-fligoo-4501609257,2027-03-16,
 Técnico en Seguridad e Higiene,Full-time,"Requisitos
 Título de Técnico/a en Higiene y Seguridad en el Trabajo.
 Experiencia en mediciones de higiene industrial.
